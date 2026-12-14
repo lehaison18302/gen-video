@@ -1,0 +1,25 @@
+﻿# File trung gian / káº¿t quáº£ render (náº·ng, sinh láº¡i Ä‘Æ°á»£c)
+build/
+output/
+
+# Godot binary (táº£i riÃªng, >100MB)
+bin/
+
+# Godot editor cache
+.godot/
+
+# BÃ­ máº­t OAuth - KHÃ”NG Ä‘Æ°a lÃªn git
+secrets/*
+!secrets/README.txt
+*.env
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# KhÃ¡c
+*.log
+.vscode/

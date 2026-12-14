@@ -1,0 +1,71 @@
+{
+  "slug": "black-hole",
+  "topic": "Hố đen",
+  "title": "Hố đen: nơi ánh sáng cũng không thể thoát ra",
+  "mood": "dark",
+  "hook": "Ở đâu đó trong vũ trụ, có một nơi mà ngay cả ánh sáng cũng không thể thoát ra.",
+  "facts": [
+    "Hố đen sao hình thành khi lõi sao khối lượng lớn sụp đổ (NASA: Black Holes).",
+    "Chân trời sự kiện: ranh giới mà vận tốc thoát bằng tốc độ ánh sáng.",
+    "Giãn nở thời gian do hấp dẫn: đồng hồ gần vật thể khối lượng lớn chạy chậm hơn so với quan sát từ xa (thuyết tương đối rộng).",
+    "Lực thủy triều kéo giãn vật thể rơi vào hố đen cỡ sao (spaghetti hóa).",
+    "Sagittarius A*: khoảng 4 triệu khối lượng Mặt Trời, EHT công bố ảnh năm 2022."
+  ],
+  "scenes": [
+    {
+      "type": "black_hole",
+      "narration": "Ở đâu đó trong vũ trụ, có một nơi mà ngay cả ánh sáng cũng không thể thoát ra.",
+      "params": {"r": [42, 30], "az": [210, 235], "el": [9, 13]},
+      "overlays": [{"text": "HỐ ĐEN", "at": 0.5, "dur": 3.6, "pos": "top"}],
+      "sfx": [{"type": "riser", "at": 0.0, "len": 3.5}],
+      "note": "Mở đầu: hố đen từ xa, đĩa bồi tụ rực sáng, camera trôi chậm."
+    },
+    {
+      "type": "supernova",
+      "narration": "Khi một ngôi sao khổng lồ cạn nhiên liệu, lõi của nó sụp đổ dưới sức nặng của chính mình, và một hố đen ra đời.",
+      "params": {"remnant": "black_hole", "collapse_at": 0.45, "r": [10, 13], "az": [0, 50], "el": [14, 18]},
+      "sfx": [{"type": "boom", "at_frac": 0.5}],
+      "note": "Sao đỏ khổng lồ co lại, lóe sáng rồi để lại lõi đen với vòng sáng."
+    },
+    {
+      "type": "black_hole",
+      "narration": "Ranh giới bao quanh nó gọi là chân trời sự kiện. Một khi đã vượt qua, sẽ không còn đường quay lại.",
+      "params": {"r": [20, 9], "az": [0, 70], "el": [10, 18]},
+      "overlays": [{"text": "CHÂN TRỜI SỰ KIỆN", "at": 1.2, "dur": 3.2}],
+      "note": "Camera lao dần về phía hố đen."
+    },
+    {
+      "type": "black_hole",
+      "narration": "Càng gần hố đen, thời gian càng trôi chậm lại. Một giờ ở đó có thể bằng nhiều năm ở xa.",
+      "params": {"r": [12, 8.5], "az": [70, 130], "el": [7, 11], "bright": 1.0},
+      "note": "Quỹ đạo thấp sát mặt phẳng đĩa, ánh sáng bị bẻ cong rõ rệt."
+    },
+    {
+      "type": "black_hole",
+      "narration": "Rơi vào một hố đen cỡ sao, cơ thể bạn sẽ bị kéo giãn thành một sợi mì dài mảnh.",
+      "params": {"r": [9, 5.2], "az": [130, 150], "el": [10, 6], "bright": 0.6},
+      "overlays": [{"text": "BỊ KÉO GIÃN", "at": 1.0, "dur": 3.0}],
+      "sfx": [{"type": "riser", "at_frac": 0.3, "len": 3.0}],
+      "note": "Cú lao vào hố đen (góc nhìn người rơi)."
+    },
+    {
+      "type": "galaxy",
+      "narration": "Ở trung tâm Ngân Hà của chúng ta là một hố đen siêu khối lượng, nặng gấp khoảng bốn triệu lần Mặt Trời.",
+      "params": {"r": [85, 4], "el": [38, 8], "az": [0, 40], "spin": 0.08},
+      "overlays": [{"text": "4 TRIỆU × MẶT TRỜI", "at": 1.5, "dur": 3.5}],
+      "note": "Zoom từ toàn cảnh Ngân Hà vào lõi sáng."
+    },
+    {
+      "type": "black_hole",
+      "narration": "Và điều đáng sợ nhất: chúng ta vẫn chưa biết chuyện gì thật sự xảy ra bên trong. Theo dõi để khám phá thêm những bí ẩn của vũ trụ.",
+      "params": {"r": [12, 46], "az": [150, 205], "el": [10, 14]},
+      "overlays": [{"text": "BÊN TRONG: ???", "at": 1.2, "dur": 3.6}],
+      "note": "Camera lùi ra xa dần, kết thúc bằng fade đen."
+    }
+  ],
+  "youtube": {
+    "title": "Hố đen: nơi ánh sáng cũng không thể thoát ra #Shorts",
+    "description": "Chuyện gì xảy ra khi một ngôi sao khổng lồ sụp đổ? Chân trời sự kiện, thời gian chậm lại và hố đen siêu khối lượng ở tâm Ngân Hà của chúng ta.",
+    "tags": ["hố đen", "black hole", "chân trời sự kiện", "Ngân Hà", "bí ẩn vũ trụ"]
+  }
+}

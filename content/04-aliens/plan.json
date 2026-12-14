@@ -1,0 +1,61 @@
+{
+  "slug": "aliens",
+  "topic": "Người ngoài hành tinh",
+  "title": "Họ ở đâu? Bí ẩn tín hiệu Wow!",
+  "mood": "tense",
+  "hook": "Ngân Hà có hàng trăm tỉ ngôi sao. Vậy họ ở đâu?",
+  "facts": [
+    "Ngân Hà có khoảng 100–400 tỉ ngôi sao; vũ trụ quan sát được có ít nhất hàng trăm tỉ thiên hà.",
+    "NASA xác nhận hơn 6.000 ngoại hành tinh (mốc đạt tháng 9/2025).",
+    "Tín hiệu Wow!: 15/8/1977, kính thiên văn vô tuyến Big Ear (Ohio), kéo dài 72 giây, Jerry Ehman ghi 'Wow!'. Chưa từng lặp lại.",
+    "Sao Tabby (KIC 8462852): mờ bất thường công bố 2015; giả thuyết siêu cấu trúc ngoài hành tinh, sau đó bụi được xem là nguyên nhân khả dĩ.",
+    "Nghịch lý Fermi."
+  ],
+  "scenes": [
+    {
+      "type": "galaxy",
+      "narration": "Ngân Hà có hàng trăm tỉ ngôi sao. Vũ trụ có hàng trăm tỉ thiên hà. Vậy… họ ở đâu?",
+      "params": {"r": [95, 55], "el": [48, 30], "az": [0, 30], "arms": 2},
+      "overlays": [{"text": "HỌ Ở ĐÂU?", "at": 0.6, "dur": 3.6, "pos": "top"}],
+      "sfx": [{"type": "riser", "at": 0.0, "len": 3.5}]
+    },
+    {
+      "type": "planet",
+      "narration": "Chúng ta đã xác nhận hơn sáu nghìn hành tinh quanh các ngôi sao khác, và một số có thể có nước lỏng.",
+      "params": {"kind": "alien", "r": [12, 7.5], "az": [-40, 10], "el": [10, 14], "sun_az": 30},
+      "overlays": [{"text": "6.000+ NGOẠI HÀNH TINH", "at": 1.2, "dur": 3.4}]
+    },
+    {
+      "type": "signal",
+      "narration": "Ngày mười lăm tháng tám năm một chín bảy bảy, kính thiên văn vô tuyến Big Ear ở Mỹ bắt được một tín hiệu cực mạnh, kéo dài bảy mươi hai giây.",
+      "params": {"col": [0.3, 0.85, 1.0], "speed": 0.3},
+      "overlays": [{"text": "15/08/1977", "at": 0.5, "dur": 3.0, "pos": "top"}],
+      "sfx": [{"type": "ping", "at": 0.8}]
+    },
+    {
+      "type": "signal",
+      "narration": "Nhà thiên văn Jerry Ehman khoanh tròn dòng dữ liệu và viết bên cạnh: Wow! Tín hiệu ấy chưa bao giờ lặp lại, và không ai biết nó đến từ đâu.",
+      "params": {"col": [1.0, 0.6, 0.25], "speed": 0.4, "r": [26, 20]},
+      "overlays": [{"text": "6EQUJ5", "at": 1.0, "dur": 2.4}, {"text": "WOW!", "at": 4.2, "dur": 3.0, "pos": "top"}],
+      "sfx": [{"type": "boom", "at": 4.2}]
+    },
+    {
+      "type": "dyson",
+      "narration": "Năm hai nghìn không trăm mười lăm, ngôi sao Tabby mờ đi một cách kì lạ. Có người đặt giả thuyết đó là một siêu công trình của người ngoài hành tinh. Dù sau đó bụi được cho là thủ phạm, ý tưởng ấy vẫn làm cả thế giới sửng sốt.",
+      "params": {"dimming": true, "fill": [0.05, 0.95], "r": [22, 12], "az": [0, 120], "el": [14, 26]},
+      "overlays": [{"text": "SAO TABBY", "at": 0.6, "dur": 3.0}],
+      "note": "Siêu cấu trúc Dyson dần bao quanh ngôi sao, ánh sáng nhấp nháy như dữ liệu thật của sao Tabby."
+    },
+    {
+      "type": "planet",
+      "narration": "Chỉ có hai khả năng: hoặc chúng ta không đơn độc, hoặc chúng ta hoàn toàn đơn độc. Cả hai đều đáng sợ như nhau. Theo dõi để khám phá thêm những bí ẩn của vũ trụ.",
+      "params": {"kind": "earth", "r": [8, 12], "az": [10, 60], "el": [10, 16], "sun_az": 40, "spin": 0.1},
+      "overlays": [{"text": "ĐƠN ĐỘC… HAY KHÔNG?", "at": 1.0, "dur": 4.0}]
+    }
+  ],
+  "youtube": {
+    "title": "Họ ở đâu? Bí ẩn tín hiệu Wow! #Shorts",
+    "description": "Nghịch lý Fermi, tín hiệu Wow! năm 1977 và ngôi sao Tabby: những bí ẩn lớn nhất trong cuộc tìm kiếm người ngoài hành tinh.",
+    "tags": ["người ngoài hành tinh", "tín hiệu Wow", "nghịch lý Fermi", "sao Tabby", "SETI"]
+  }
+}

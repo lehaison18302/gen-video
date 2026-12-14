@@ -1,0 +1,20 @@
+; Engine file: do not edit unless you know what you are doing.
+config_version=5
+
+[application]
+
+config/name="CosmosRenderer"
+run/main_scene="res://main.tscn"
+run/disable_stdout=false
+
+[display]
+
+window/size/viewport_width=270
+window/size/viewport_height=480
+window/vsync/vsync_mode=0
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0, 0, 0, 1)

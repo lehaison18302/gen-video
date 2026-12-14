@@ -1,0 +1,45 @@
+{
+  "language": "vi",
+  "tts": {
+    "engine": "edge",
+    "voice": "vi-VN-NamMinhNeural",
+    "rate": "-8%",
+    "pitch": "-6Hz",
+    "volume": "+0%"
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crf": 21
+  },
+  "timing": {
+    "lead": 0.4,
+    "tail": 0.6,
+    "min_scene": 3.0
+  },
+  "audio": {
+    "music_gain": 0.55,
+    "duck": 0.6,
+    "sample_rate": 48000
+  },
+  "captions": {
+    "font": "C:/Windows/Fonts/segoeuib.ttf",
+    "font_fallback": "C:/Windows/Fonts/arialbd.ttf",
+    "size": 70,
+    "max_words": 5,
+    "y_ratio": 0.64
+  },
+  "youtube": {
+    "privacy": "private",
+    "category_id": "27",
+    "made_for_kids": false,
+    "contains_synthetic_media": false,
+    "default_language": "vi",
+    "default_tags": ["vũ trụ", "thiên văn học", "khám phá vũ trụ", "space", "shorts"],
+    "description_footer": "Video được tạo bằng đồ họa 3D thủ tục (procedural) và giọng đọc tổng hợp.\n#vũtrụ #thiênvănhọc #Shorts"
+  },
+  "gemini": {
+    "model": "gemini-2.5-flash"
+  }
+}
